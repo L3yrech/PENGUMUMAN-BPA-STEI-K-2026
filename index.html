@@ -118,7 +118,7 @@ D.bid.forEach(function(b){
 var t=D.tpb;
 h+=sec(head('Komite TPB STEI-K 2026','5 orang'),'<div class="lead">'+card('KOMITE TPB',t.k,1)+'</div><div class="stl">ANGGOTA DESAIN KOMITE TPB</div>'+grid(t.des,'DESAIN')+'<div class="stl">ANGGOTA SOSIAL MEDIA KOMITE TPB</div>'+grid(t.sos,'SOSMED'));
 document.getElementById('app').innerHTML=h;
-var el=document.getElementById('count'),i=0,tg=100;
+var el=document.getElementById('count'),i=0,tg=101;
 var iv=setInterval(function(){i+=4;if(i>=tg){i=tg;clearInterval(iv)}el.textContent=i},40);
 for(var s=0;s<28;s++){var d=document.createElement('div');d.className='star';d.style.left=Math.random()*100+'%';d.style.top=Math.random()*100+'%';d.style.animationDelay=(Math.random()*3)+'s';document.body.appendChild(d)}
 var rv=document.querySelectorAll('.rev');
